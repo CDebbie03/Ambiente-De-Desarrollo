@@ -1,0 +1,23 @@
+{
+  "name": "calculadora-envios-cli",
+  "version": "1.0.0",
+  "description": "CLI para calcular costo de envíos con fecha estimada de entrega",
+  "main": "index.js",
+  "bin": {
+    "envio": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "envios",
+    "logistica",
+    "cli",
+    "dayjs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dayjs": "^1.11.13"
+  }
+}
